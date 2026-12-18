@@ -84,58 +84,58 @@ export const technicalSkills = {
     {
       title: "Programming Languages",
       skills: [
-        { name: "Python", level: 92 },
-        { name: "SQL", level: 88 },
-        { name: "C++", level: 80 },
-        { name: "C", level: 75 }
+        "Python",
+        "SQL",
+        "C++",
+        "C"
       ]
     },
     {
       title: "GenAI & LLMs",
       skills: [
-        { name: "Prompt Engineering & OpenAI APIs", level: 88 },
-        { name: "Agentic AI", level: 86 },
-        { name: "LLM Application Development", level: 85 },
-        { name: "RAG & LangChain", level: 84 },
-        { name: "Multi-Agent Systems", level: 82 }
+        "Prompt Engineering & OpenAI APIs",
+        "Agentic AI",
+        "LLM Application Development",
+        "RAG & LangChain",
+        "Multi-Agent Systems"
       ]
     },
     {
       title: "Machine Learning & Core Concepts",
       skills: [
-        { name: "Machine Learning", level: 90 },
-        { name: "Data Structures & Algorithms", level: 85 },
-        { name: "NLP", level: 82 },
-        { name: "Deep Learning", level: 80 },
-        { name: "OOP", level: 85 }
+        "Machine Learning",
+        "Data Structures & Algorithms",
+        "NLP",
+        "Deep Learning",
+        "OOP"
       ]
     },
     {
       title: "Data Handling",
       skills: [
-        { name: "Data Cleaning", level: 92 },
-        { name: "Data Preprocessing", level: 92 },
-        { name: "EDA", level: 90 },
-        { name: "Matplotlib Visualization", level: 88 }
+        "Data Cleaning",
+        "Data Preprocessing",
+        "EDA",
+        "Matplotlib Visualization"
       ]
     },
     {
       title: "Tools & Platforms",
       skills: [
-        { name: "Pandas & NumPy", level: 92 },
-        { name: "Jupyter Notebook", level: 92 },
-        { name: "Scikit-learn", level: 90 },
-        { name: "Git & GitHub", level: 90 },
-        { name: "Docker", level: 78 }
+        "Pandas & NumPy",
+        "Jupyter Notebook",
+        "Scikit-learn",
+        "Git & GitHub",
+        "Docker"
       ]
     },
     {
       title: "Databases",
       skills: [
-        { name: "MySQL", level: 88 },
-        { name: "PostgreSQL", level: 82 },
-        { name: "MongoDB", level: 80 },
-        { name: "Supabase", level: 78 }
+        "MySQL",
+        "PostgreSQL",
+        "MongoDB",
+        "Supabase"
       ]
     }
   ]
